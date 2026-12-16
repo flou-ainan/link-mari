@@ -254,7 +254,9 @@
 
     .link-text {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: baseline;
       min-width: 0;
       text-align: left;
     }
@@ -267,11 +269,13 @@
       line-height: 1.2;
     }
 
-    .link-subtitle {
-      font-size: 0.76rem;
-      color: var(--ink-muted);
-      margin-top: 0.2rem;
-      line-height: 1.35;
+    .link-price {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: var(--bordeaux);
+      line-height: 1.2;
+      white-space: nowrap;
     }
 
     .link-arrow {
@@ -439,7 +443,7 @@
             '      </div>',
             '      <div class="link-text">',
             '        <span class="link-title">' + link.title + '</span>',
-            '        <span class="link-subtitle">' + link.subtitle + '</span>',
+            '        <span class="link-price">' + link.price + '</span>',
             '      </div>',
             '    </div>',
             '    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">',
