@@ -1,65 +1,81 @@
 {
   "profile": {
     "name": "Mariana Enacles",
-    "role": "Professora de Crochê • Peças Autorais",
-    "bio": "Ensinando a arte do crochê contemporâneo com técnica, leveza e acabamento impecável.",
-    "avatar": "https://i.ibb.co/VW3NB4tJ/935520490-17961710871271342-3202384984857347133-n.jpg"
+    "role": "Escolha sua próxima peça",
+    "bio": "Todas as videoaulas são com o passo a passo completo, lista de materiais e suporte individual",
+    "avatar": "/images/profile.webp"
   },
   "links": [
     {
-      "title": "Bolsa Capri",
+      "title": "Coleção Verano",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/R108928839S",
-      "image": "https://i.ibb.co/tpsQ8wK2/Bolsa-Carpri.jpg",
+      "price": "147$",
+      "url": "https://pay.hotmart.com/C107729239F?checkoutMode=10&_gl=1",
+      "image": "/images/link-labels/colecao-verano.webp",
       "delay": 1
     },
     {
-      "title": "Bolsa Nalu",
+      "title": "Coleção Encanto",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/I108928321U",
-      "image": "https://i.ibb.co/vgmnRsF/Bolsa-Nalu.jpg",
+      "price": "147$",
+      "url": "https://pay.hotmart.com/I103584224S?off=oeppo077&checkoutMode=10",
+      "image": "/images/link-labels/Coleção Encanto.webp",
       "delay": 2
     },
     {
       "title": "Bolsa Duna",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/B108909329B",
-      "image": "https://i.ibb.co/ycCmmStx/Bolsa-Duna.jpg",
+      "price": "67$",
+      "url": "https://pay.hotmart.com/B108909329B?checkoutMode=10",
+      "image": "/images/link-labels/Bolsa Duna.webp",
       "delay": 3
+    },
+    {
+      "title": "Bolsa Capri",
+      "subtitle": "Curso com acesso imediato e vitalício",
+      "price": "37$",
+      "url": "https://pay.hotmart.com/R108928839S?off=63agunzw&checkoutMode=10&fbclid=PAdGRleAWPM3RleHRuA2FlbQExAHBkb2YCZmRpZBZRQ35tKHLMpxiQ7DB-CewwdtZZ3pNVc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnEj_v-u39ol_XsXq5PGq9Gr_BUWlSLERS6355BJvNO_AvinyoLrLEYHqJUcc_aem_plPs5iwGjlozLecnP17dWg&bid=1797411873152",
+      "image": "/images/link-labels/Bolsa Carpri.webp",
+      "delay": 4
+    },
+    {
+      "title": "Bolsa Brisa",
+      "subtitle": "Curso com acesso imediato e vitalício",
+      "price": "47$",
+      "url": "https://pay.hotmart.com/N97784347Q?checkoutMode=10&bid=1738344297314",
+      "image": "/images/link-labels/colecao-verano.webp",
+      "delay": 5
     },
     {
       "title": "Bolsa Diana",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/I107356497W",
-      "image": "https://i.ibb.co/CZDTWkx/Bolsa-Diana.jpg",
-      "delay": 4
-    },
-    {
-      "title": "Coleção Encanto",
-      "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/I103584224S",
-      "image": "https://i.ibb.co/s9SjXwYc/Cole-o-Encanto.jpg",
-      "delay": 5
-    },
-    {
-      "title": "Bolsa Flora",
-      "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/W99050321P?checkoutMode=10&",
-      "image": "https://i.ibb.co/vCRt0BGV/Bolsa-Flora.jpg",
+      "price": "27$",
+      "url": "https://pay.hotmart.com/I107356497W?checkoutMode=10",
+      "image": "/images/link-labels/Bolsa Diana.webp",
       "delay": 5
     },
     {
       "title": "Bolsa Olga",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/E96841371U",
-      "image": "https://i.ibb.co/67NKTqbD/Bolsa-Olga.jpg",
+      "price": "47$",
+      "url": "https://pay.hotmart.com/E96841371U?checkoutMode=10&_",
+      "image": "/images/link-labels/Bolsa Olga.webp",
       "delay": 5
     },
     {
-      "title": "Coleção Verano",
+      "title": "Bolsa Flora",
       "subtitle": "Curso com acesso imediato e vitalício",
-      "url": "https://pay.hotmart.com/C107729239F?checkoutMode=10&_gl=1 ",
-      "image": "https://i.ibb.co/67NKTqbD/Bolsa-Olga.jpg",
+      "price": "27$",
+      "url": "https://pay.hotmart.com/W99050321P?checkoutMode=10&",
+      "image": "/images/link-labels/Bolsa Flora.webp",
+      "delay": 5
+    },
+    {
+      "title": "Bolsa Nalu",
+      "subtitle": "Curso com acesso imediato e vitalício",
+      "price": "37$",
+      "url": "https://pay.hotmart.com/I108928321U?checkoutMode=10",
+      "image": "/images/link-labels/Bolsa Nalu.webp",
       "delay": 5
     }
   ],
